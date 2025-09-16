@@ -1,0 +1,11 @@
+timestamp,host,process,pid,message
+2023-11-01 12:01:00,server1,sshd,1483,Accepted publickey for root from 192.168.1.1 port 54836 ssh2
+2023-11-01 12:03:12,server2,kernel,9321,CPU1: Package temperature above threshold, cpu clock throttled
+2023-11-01 12:06:21,web1,nginx,3648,192.168.1.10 - - [01/Nov/2024:12:06:21 +0000] "GET / HTTP/1.1" 200 612
+2023-11-01 12:09:05,db1,systemd,2503,Started Session 5 of user root.
+2023-11-01 12:13:10,cache1,cron,4765,(root) CMD (run-parts /etc/cron.daily)
+2023-11-01 12:15:45,server1,sudo,5784,user1 : TTY=pts/0 ; PWD=/home/user1 ; USER=root ; COMMAND=/bin/ls
+2023-11-01 12:19:32,server2,auditd,6143,AVC avc:  denied  { read } for  pid=1234 comm="nginx"
+2023-11-01 12:23:47,web1,dhclient,7321,bound to 192.168.1.100 -- renewal in 3600 seconds
+2023-11-01 12:28:09,db1,sshd,8413,Failed password for invalid user admin from 192.168.1.5 port 22 ssh2
+2023-11-01 12:30:54,cache1,nginx,9324,192.168.1.10 - - [01/Nov/2024:12:30:54 +0000] "GET /index.html HTTP/1.1" 404 320
